@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>C.Ronaldo Stats 2026</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: #0f0f0f;
+        color: white;
+        text-align: center;
+    }
+
+    /* Navbar */
+    .navbar {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 10px 20px;
+        background: #111;
+    }
+
+    .logo img {
+        width: 40px;
+        height: 40px;
+    }
+
+    /* Button */
+    .btn {
+        padding: 15px 25px;
+        font-size: 18px;
+        border: none;
+        cursor: pointer;
+        color: white;
+        background: linear-gradient(90deg, green, red);
+        border-radius: 8px;
+        margin-top: 40px;
+    }
+
+    .btn:hover {
+        opacity: 0.85;
+    }
+
+    /* Stats box */
+    .stats {
+        display: none;
+        margin-top: 30px;
+        font-size: 22px;
+    }
+
+    /* Circular image */
+    .player-img {
+        width: 180px;
+        height: 180px;
+        border-radius: 50%;
+        object-fit: cover;
+        margin-top: 20px;
+        border: 3px solid white;
+    }
+</style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<div class="navbar">
+    <div>⚽ Ronaldo Stats</div>
+    <div class="logo">
+        <!-- Replace this with real Portugal logo if you want -->
+        <img src="https://upload.wikimedia.org/wikipedia/commons/5/5c/Flag_of_Portugal.svg" alt="Portugal">
+    </div>
+</div>
+
+<h1>C.Ronaldo Stats 2026</h1>
+
+<button class="btn" onclick="showStats()">Click to View Stats</button>
+
+<div class="stats" id="statsBox">
+    <img class="player-img" src="https://i.postimg.cc/wTxd2q5x/a7c03746498ac653361da1d067857bb8.jpg" alt="Ronaldo">
+
+    <p><b>Matches:</b> 30</p>
+    <p><b>Goals:</b> 28</p>
+    <p><b>Assists:</b> 2</p>
+</div>
+
+<script>
+    function showStats() {
+        document.getElementById("statsBox").style.display = "block";
+    }
+</script>
+
+</body>
+</html>
